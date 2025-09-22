@@ -1,6 +1,6 @@
 # Hybrid-ABTM-paper-code
 
-Implementation of the **Hybrid Attention-Based Text Model (ABTM)** for Arabic text classification.  
+Implementation of the **A Hybrid Attention-Based Transformer Model for Arabic News Classification Using Text Embedding and Deep Learning** for Arabic text classification.  
 This repository reproduces the pipeline from the reference paper, including preprocessing, feature extraction, model building, evaluation, and interpretability with **LIME**.
 
 ---
@@ -103,5 +103,18 @@ This helps understand **why** the model predicts a certain category.
   ![LIME Diverse](figures/diverse.png)
 
 ---
+
+##  Reference
+
+This repository contains an implementation of the following paper:
+
+> **A Hybrid Attention-Based Transformer Model for Arabic News Classification Using Text Embedding and Deep Learning**  
+> MD. Mithun Hossain, MD. Shakil Hossain, Mejdl Safran, Sultan Alfarhood, Meshal Alfarhood, and M. F. Mridha (Senior Member, IEEE)  
+> [DOI: 10.1109/ACCESS.2024.3522061](https://doi.org/10.1109/ACCESS.2024.3522061)  
+> [IEEE Xplore Link](https://ieeexplore.ieee.org/document/10813345)
+
+This repo reproduces the architecture, preprocessing pipeline, augmentation strategy (with Arabic WordNet), hybrid feature fusion (TF-IDF + BoW + Transformer embeddings), and evaluation experiments described in the paper.  
+Additionally, visualizations such as confusion matrix, ROC curves, precision-recall curves, training dynamics, and LIME interpretability are included.
+
 
 ## Repository Structure
